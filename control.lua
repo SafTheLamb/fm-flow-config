@@ -375,7 +375,7 @@ local function on_entity_settings_pasted(event)
 	
 	-- don't put the pipe into an invalid state (should not be possible anymore)
 	if num_open < 2 then
-		player.create_local_flying_text{text={"fc-tools.cant-place-invalid"}, create_at_cursor=true}
+		player.create_local_flying_text{text="UNKNOWN ERROR", create_at_cursor=true}
 		player.play_sound{path="utility/cannot_build", position=pipe.position}
 		return
 	end
